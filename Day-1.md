@@ -1,5 +1,7 @@
 # [Part 2](https://adventofcode.com/2023/day/2#part2)
 
+![Day 2 is so fking hard](https://preview.redd.it/5m7cnre6ht3c1.jpg?width=960&crop=smart&auto=webp&s=20bd30f5c0cee3d2aae2768a304794165f42b4bd)
+
 This one seems especially challenging.
 
 While many people thought of replacing all occurrences of numbers with the actual number, it does not actually solve this question. For instance, a string `2eightwo` will get processed into `28wo` and produce an answer of 28. However, the actual answer is 22 because the last occurrence of a number is the "two" at the very end.
