@@ -1,4 +1,4 @@
-# Part 2
+# [Part 2](https://adventofcode.com/2023/day/2#part2)
 
 This one seems especially challenging.
 
