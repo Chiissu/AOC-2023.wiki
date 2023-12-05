@@ -26,4 +26,4 @@ Simple enough, the first digit is 2, and the last digit is also 2, so the answer
 
 Since we can ignore all the values in the middle, we can just store the first and the current latest number as we check the line character by character. When checking each character, it would be intuitive to deal with a number character and to match the next several characters for a number string.
 
-This implementation can be fully procedural with just some loops and conditions, and some u8 instead of a HashMap (array). You can see our example implementation in [zig](https://github.com/Chiissu/AOC-2023/blob/zig/day1-p2/src/main.zig).
+This implementation can be fully procedural with just some loops and conditions, and some u8 instead of a HashMap (array). You can see our example implementation in [zig](https://github.com/Chiissu/AOC-2023/blob/zig/day1-p2/src/main.zig) or [go](https://github.com/Chiissu/AOC-2023/blob/go/1/pt2/main.go).
